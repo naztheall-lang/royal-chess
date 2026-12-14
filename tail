@@ -1,0 +1,40 @@
+> Task :app:processDebugManifest
+> Task :app:javaPreCompileDebug
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:desugarDebugFileDependencies
+> Task :app:checkDebugDuplicateClasses
+> Task :app:mergeDebugJniLibFolders
+> Task :app:processDebugManifestForPackage
+> Task :app:mergeLibDexDebug
+> Task :app:processDebugResources
+> Task :app:mergeDebugNativeLibs
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:stripDebugDebugSymbols
+> Task :app:mergeExtDexDebug
+
+> Task :app:compileDebugKotlin
+w: file:///tmp/x/RoyalChess/app/src/main/java/com/royalchess/app/engine/GameReviewer.kt:88:57 Condition is always 'true'.
+w: file:///tmp/x/RoyalChess/app/src/main/java/com/royalchess/app/online/OnlineClient.kt:72:31 Unchecked cast of 'kotlin.Any?' to 'kotlin.collections.Map<kotlin.String, kotlin.Any?>'.
+w: file:///tmp/x/RoyalChess/app/src/main/java/com/royalchess/app/ui/Sounds.kt:10:49 'constructor(p0: Int, p1: Int, p2: Int): SoundPool' is deprecated. Deprecated in Java.
+w: file:///tmp/x/RoyalChess/app/src/main/java/com/royalchess/app/ui/Ui.kt:87:16 'var statusBarColor: Int' is deprecated. Deprecated in Java.
+w: file:///tmp/x/RoyalChess/app/src/main/java/com/royalchess/app/ui/Ui.kt:88:16 'var navigationBarColor: Int' is deprecated. Deprecated in Java.
+
+> Task :app:compileDebugJavaWithJavac NO-SOURCE
+> Task :app:dexBuilderDebug
+> Task :app:mergeDebugGlobalSynthetics
+> Task :app:processDebugJavaRes
+> Task :app:mergeProjectDexDebug
+> Task :app:mergeDebugJavaResource
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect
+> Task :app:assembleDebug
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1797279246195.json
+
+BUILD SUCCESSFUL in 49s
+36 actionable tasks: 36 executed
